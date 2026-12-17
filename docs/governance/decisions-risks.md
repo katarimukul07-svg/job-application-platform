@@ -6,13 +6,16 @@
 - Low-cost architecture; test synthetic and then real consenting profiles.
 - One public monorepo now, with frontend/backend/AI extraction later.
 
-## Proposed architecture decisions
+## Architecture decisions
+See [ADR index](../architecture/adr/README.md) for the reviewed design baseline, [component ownership](../architecture/component-ownership.md) and [unresolved vendor choices](../architecture/architecture-review-fnd-01.md). These are recommendations pending downstream validation, not vendor contracts.
 ADR-001: modular monolith; lower operating complexity, separate worker process. Revisit at independent scaling/ownership need.
 ADR-002: PostgreSQL + pgvector; transactional integrity and vector search in one system. Benchmark before specialized vector store.
 ADR-003: durable queue with outbox; at-least-once delivery and explicit dedup/reconciliation.
 ADR-004: model abstraction; per-task evaluation and cost tracking; avoid vendor lock-in.
 ADR-005: authorized integration first, manual fallback; no scraping bypass.
-ADR-006: public documentation only, no PII/secrets; licensing decision pending.
+ADR-006: public monorepo, branch-first changes and documented merge history; no PII/secrets; licensing decision pending.
+ADR-007: tenant isolation and restricted shared identity.
+ADR-008: versioned API and small deployment footprint.
 
 ## Risks
 | Risk | Mitigation | State |
