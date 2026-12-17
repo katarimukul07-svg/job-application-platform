@@ -1,0 +1,2 @@
+# Contributing
+Use scoped changes, feature branches, PRs and documented acceptance criteria. Update contracts, architecture decisions and tests with changes. Never upload actual candidate, customer, credential, browser-session or production data. Report security concerns privately to the repository owner rather than exposing exploit or user data in public issues. No license file is present; owner must decide licensing before external contributions are solicited.

@@ -1,0 +1,25 @@
+# Local configuration / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+# Local data and candidate files
+data/private/
+uploads/
+resumes/
+*.sqlite*
+# Build and cache
+node_modules/
+.next/
+dist/
+build/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+playwright-report/
+test-results/
+.DS_Store
