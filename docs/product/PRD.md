@@ -32,3 +32,5 @@ Skills assessments, coding challenges, profile evidence, interview preparation, 
 
 ## Not settled
 Detailed UX, conflict-review SLA, job-source contracts, candidate consent retention, exact pricing, pilot thresholds, final branding and legal review.
+
+See [MVP acceptance baseline](mvp-acceptance.md) for role ownership, release gates and test scenarios.
