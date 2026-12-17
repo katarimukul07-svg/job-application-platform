@@ -26,3 +26,5 @@ Use UUID identifiers, UTC timestamps, version columns, foreign keys and migratio
 Tenant-scoped indexes and unique constraints include tenant_id. Candidate and job account dedup are separate concerns; cross-company conflicts do not grant access. Encrypt contact and document data. Store private content outside audit logs; hashes and opaque references support integrity without leaking resume text. Delete or restrict derived vectors when consent expires or is withdrawn according to approved retention policy.
 
 Migration tests: forward migration, rollback/recovery, tenant isolation, FK integrity, idempotent insertion, duplicate races, revoke versus queued submission race.
+
+See [MVP ERD and migration strategy](erd.md) for the detailed proposed relational design.
